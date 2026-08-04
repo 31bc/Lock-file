@@ -1,4 +1,4 @@
-# 🔥 Hell Locker
+#  Hell Locker
 
 <p align="center">
 
@@ -17,7 +17,7 @@
 
 ---
 
-# 📌 Overview
+#  Overview
 
 **Hell Locker** is a Windows desktop application developed in **C#** using the **.NET platform**.
 
@@ -25,11 +25,11 @@ The project focuses on creating a simple and efficient workflow for protecting f
 
 Hell Locker combines multiple technologies into one application:
 
-- 🔐 Data encryption
-- 📦 File compression
-- 📁 Custom archive format
-- ⚡ Efficient file processing
-- 🖥️ Modern .NET architecture
+-  Data encryption
+-  File compression
+-  Custom archive format
+-  Efficient file processing
+-  Modern .NET architecture
 
 
 The goal of the project is to provide a lightweight and reliable solution for managing protected file archives.
@@ -37,10 +37,10 @@ The goal of the project is to provide a lightweight and reliable solution for ma
 
 ---
 
-# 🧩 Components
+#  Components
 
 
-## 🔥 Hell Locker Builder
+##  Hell Locker Builder
 
 The Builder component is responsible for creating protected archives.
 
@@ -75,7 +75,7 @@ Features:
 ---
 
 
-## 🔓 Hell Locker Unlocker
+##  Hell Locker Unlocker
 
 The Unlocker component restores files from generated archives.
 
@@ -108,7 +108,7 @@ Features:
 
 ---
 
-# ⚙️ How It Works
+#  How It Works
 
 
 ## 1. File Preparation
@@ -168,25 +168,25 @@ Technologies:
 
 ---
 
-# ✨ Features
+#  Features
 
 
-## 🔐 Encryption
+##  Encryption
 
 Uses password-based encryption to protect stored archive data.
 
 
-## 📦 Compression
+##  Compression
 
 Integrated compression system helps reduce archive size before storage.
 
 
-## ⚡ Performance
+##  Performance
 
 Streaming file processing provides efficient memory usage and stable performance.
 
 
-## 📁 Custom Archive Format
+##  Custom Archive Format
 
 Hell Locker creates a dedicated archive format:
 
@@ -195,7 +195,7 @@ Hell Locker creates a dedicated archive format:
 ```
 
 
-## 🖥️ Modern Technology
+##  Modern Technology
 
 Built using:
 
@@ -208,7 +208,7 @@ Windows x64
 
 ---
 
-# 🚀 Usage
+#  Usage
 
 
 ## Creating an Archive
@@ -251,7 +251,7 @@ Document.Shadow
 
 ---
 
-# 📂 Archive Format
+#  Archive Format
 
 
 Hell Locker uses a custom archive structure:
@@ -276,7 +276,7 @@ Hell Locker uses a custom archive structure:
 
 ---
 
-# 🛠 Technical Information
+#  Technical Information
 
 
 | Component | Technology |
@@ -291,8 +291,7 @@ Hell Locker uses a custom archive structure:
 
 
 ---
-
-# 🎯 Project Goals
+ Project Goals
 
 
 Hell Locker was created to demonstrate:
@@ -311,7 +310,7 @@ The project focuses on combining security concepts with a clean and simple user 
 
 ---
 
-# 📸 Screenshots
+#  Screenshots
 
 Add application screenshots here:
 
@@ -332,7 +331,7 @@ Archive Example
 
 ---
 
-# 💻 Development
+#  Development
 
 
 Built with:
@@ -354,7 +353,7 @@ Visual Studio
 
 ---
 
-# 📜 License
+#  License
 
 
 MIT License
@@ -364,7 +363,7 @@ MIT License
 
 <p align="center">
 
-🔥 <b>Hell Locker</b>
+ <b>Hell Locker</b>
 
 <br>
 
