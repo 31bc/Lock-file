@@ -1,646 +1,377 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+# 🔥 Hell Locker
 
-<title>Hell Locker | Secure File Protection</title>
+<p align="center">
 
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family: "Segoe UI", sans-serif;
-}
-
-body{
-    background:#050505;
-    color:#fff;
-    overflow-x:hidden;
-}
-
-
-/* Background */
-
-body::before{
-    content:"";
-    position:fixed;
-    width:500px;
-    height:500px;
-    background:#ff003c;
-    filter:blur(180px);
-    opacity:.15;
-    top:-100px;
-    left:-100px;
-    z-index:-1;
-}
-
-body::after{
-    content:"";
-    position:fixed;
-    width:500px;
-    height:500px;
-    background:#7000ff;
-    filter:blur(180px);
-    opacity:.15;
-    bottom:-100px;
-    right:-100px;
-    z-index:-1;
-}
-
-
-
-/* Hero */
-
-.hero{
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    padding:40px;
-}
-
-
-.hero h1{
-
-    font-size:80px;
-    letter-spacing:8px;
-
-    background:linear-gradient(
-        90deg,
-        #ff003c,
-        #ff9900,
-        #fff
-    );
-
-    -webkit-background-clip:text;
-    color:transparent;
-
-}
-
-
-.hero p{
-
-    max-width:850px;
-    margin:30px auto;
-
-    font-size:20px;
-    color:#aaa;
-    line-height:1.8;
-
-}
-
-
-.badges span{
-
-    display:inline-block;
-    padding:10px 20px;
-    margin:8px;
-
-    border:1px solid #333;
-    border-radius:30px;
-
-    background:#111;
-
-    color:#ff5555;
-
-}
-
-
-
-
-/* Sections */
-
-section{
-
-    max-width:1200px;
-    margin:auto;
-    padding:80px 30px;
-
-}
-
-
-.title{
-
-    text-align:center;
-    font-size:45px;
-    margin-bottom:40px;
-
-}
-
-
-
-/* Cards */
-
-
-.cards{
-
-    display:grid;
-    grid-template-columns:
-    repeat(auto-fit,minmax(250px,1fr));
-
-    gap:25px;
-
-}
-
-
-.card{
-
-    background:
-    linear-gradient(
-    145deg,
-    #111,
-    #080808
-    );
-
-    padding:30px;
-
-    border-radius:20px;
-
-    border:1px solid #222;
-
-    transition:.4s;
-
-}
-
-
-.card:hover{
-
-    transform:translateY(-10px);
-
-    border-color:#ff003c;
-
-    box-shadow:
-    0 0 30px #ff003c40;
-
-}
-
-
-.card h3{
-
-    color:#ff4444;
-    margin-bottom:15px;
-
-}
-
-
-.card p{
-
-    color:#aaa;
-    line-height:1.7;
-
-}
-
-
-
-
-/* Workflow */
-
-
-.steps{
-
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-gap:20px;
-
-}
-
-
-.step{
-
-background:#101010;
-
-padding:25px;
-
-width:250px;
-
-border-radius:15px;
-
-border:1px solid #222;
-
-text-align:center;
-
-}
-
-
-.step b{
-
-display:block;
-
-font-size:40px;
-
-color:#ff003c;
-
-margin-bottom:10px;
-
-}
-
-
-
-
-
-/* Table */
-
-
-table{
-
-width:100%;
-border-collapse:collapse;
-
-background:#0d0d0d;
-
-border-radius:20px;
-
-overflow:hidden;
-
-}
-
-
-td{
-
-padding:20px;
-
-border-bottom:1px solid #222;
-
-}
-
-
-td:first-child{
-
-color:#ff5555;
-font-weight:bold;
-
-}
-
-
-
-/* Code box */
-
-
-.code{
-
-background:#000;
-
-padding:25px;
-
-border-radius:15px;
-
-border:1px solid #333;
-
-color:#ff6666;
-
-font-family:monospace;
-
-font-size:18px;
-
-}
-
-
-
-
-/* Footer */
-
-
-footer{
-
-text-align:center;
-
-padding:40px;
-
-color:#777;
-
-border-top:1px solid #222;
-
-}
-
-
-
-@media(max-width:700px){
-
-.hero h1{
-
-font-size:45px;
-
-}
-
-.title{
-
-font-size:35px;
-
-}
-
-}
-
-
-</style>
-
-</head>
-
-
-<body>
-
-
-
-<div class="hero">
-
-<div>
-
-<h1>HELL LOCKER</h1>
-
-
-<p>
-A modern Windows file protection and archive system built with
-C# and .NET 9. Combining encryption, compression and custom archive
-technology into one powerful workflow.
-</p>
-
-
-<div class="badges">
-
-<span>C#</span>
-<span>.NET 9</span>
-<span>AES-256</span>
-<span>Windows x64</span>
-<span>.Shadow Format</span>
-
-</div>
-
-
-</div>
-
-</div>
-
-
-
-
-<section>
-
-<h2 class="title">
-About Hell Locker
-</h2>
-
-
-<p style="color:#aaa;font-size:20px;line-height:2;text-align:center">
-
-Hell Locker is a desktop security application designed to transform
-normal files into protected encrypted archives.
-The project focuses on secure file packaging, efficient processing,
-and a simple restoration workflow.
-
-Built completely with C# and .NET,
-Hell Locker provides a lightweight solution for managing protected
-file containers through a custom archive format.
+<img src="https://img.shields.io/badge/Language-C%23-blue">
+<img src="https://img.shields.io/badge/Framework-.NET%209-purple">
+<img src="https://img.shields.io/badge/Platform-Windows%20x64-green">
+<img src="https://img.shields.io/badge/Archive-.Shadow-red">
 
 </p>
 
 
-</section>
-
-
-
-
-
-<section>
-
-
-<h2 class="title">
-Core Features
-</h2>
-
-
-<div class="cards">
-
-
-<div class="card">
-
-<h3>🔐 Encryption</h3>
-
-<p>
-Uses AES based encryption with password derived keys
-to protect stored file data.
+<p align="center">
+<b>A secure file archive and protection system built with C# and .NET 9.</b>
 </p>
 
-</div>
+
+---
+
+# 📌 Overview
+
+**Hell Locker** is a Windows desktop application developed in **C#** using the **.NET platform**.
+
+The project focuses on creating a simple and efficient workflow for protecting files by transforming them into custom encrypted archive containers.
+
+Hell Locker combines multiple technologies into one application:
+
+- 🔐 Data encryption
+- 📦 File compression
+- 📁 Custom archive format
+- ⚡ Efficient file processing
+- 🖥️ Modern .NET architecture
 
 
-
-<div class="card">
-
-<h3>📦 Compression</h3>
-
-<p>
-Integrated GZip compression reduces archive size before
-the encryption process.
-</p>
-
-</div>
+The goal of the project is to provide a lightweight and reliable solution for managing protected file archives.
 
 
+---
 
-<div class="card">
-
-<h3>⚡ Performance</h3>
-
-<p>
-Streaming based processing allows efficient handling of
-different file sizes.
-</p>
-
-</div>
+# 🧩 Components
 
 
+## 🔥 Hell Locker Builder
 
-<div class="card">
+The Builder component is responsible for creating protected archives.
 
-<h3>📁 Custom Format</h3>
+Workflow:
 
-<p>
-Creates a dedicated .Shadow archive container
-for protected files.
-</p>
-
-</div>
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-<section>
-
-
-<h2 class="title">
-How It Works
-</h2>
-
-
-
-<div class="steps">
-
-
-<div class="step">
-
-<b>01</b>
-
+```
 Select File
+     |
+     ↓
+Process Data
+     |
+     ↓
+Compress Content
+     |
+     ↓
+Encrypt Archive
+     |
+     ↓
+Create .Shadow File
+```
 
-</div>
+
+Features:
+
+- File selection
+- Archive generation
+- Data compression
+- Encryption process
+- Custom archive creation
 
 
-<div class="step">
+---
 
-<b>02</b>
 
+## 🔓 Hell Locker Unlocker
+
+The Unlocker component restores files from generated archives.
+
+Workflow:
+
+```
+Open .Shadow Archive
+        |
+        ↓
 Enter Password
+        |
+        ↓
+Decrypt Data
+        |
+        ↓
+Extract Content
+        |
+        ↓
+Restore Original File
+```
 
-</div>
 
+Features:
 
-<div class="step">
+- Archive reading
+- Password verification
+- Data restoration
+- Original file recovery
 
-<b>03</b>
 
-Create .Shadow Archive
+---
 
-</div>
+# ⚙️ How It Works
 
 
-<div class="step">
+## 1. File Preparation
 
-<b>04</b>
+Hell Locker processes the selected file using a streaming-based system.
 
-Restore When Needed
+This design allows efficient handling of different file sizes while maintaining stable performance.
 
-</div>
 
+---
 
-</div>
 
+## 2. Compression
 
-</section>
+Before creating the archive, file data is compressed using GZip technology.
 
+Advantages:
 
+- Reduced archive size
+- Faster storage
+- Better efficiency
 
 
+---
 
 
+## 3. Encryption
 
-<section>
+After compression, the data is protected using cryptographic algorithms.
 
+Security architecture:
 
-<h2 class="title">
-Technical Details
-</h2>
+```
+Password
 
+↓
 
-<table>
+PBKDF2 Key Derivation
 
+↓
 
-<tr>
-<td>Language</td>
-<td>C#</td>
-</tr>
+AES Encryption
 
+↓
 
-<tr>
-<td>Framework</td>
-<td>.NET 9</td>
-</tr>
+Protected Archive
+```
 
 
-<tr>
-<td>Encryption</td>
-<td>AES-256 CBC</td>
-</tr>
+Technologies:
 
+- AES-256 encryption
+- CBC mode
+- PBKDF2 key generation
+- Unique archive parameters
 
-<tr>
-<td>Key Derivation</td>
-<td>PBKDF2</td>
-</tr>
 
+---
 
-<tr>
-<td>Compression</td>
-<td>GZip</td>
-</tr>
+# ✨ Features
 
 
-<tr>
-<td>Platform</td>
-<td>Windows x64</td>
-</tr>
+## 🔐 Encryption
 
+Uses password-based encryption to protect stored archive data.
 
-<tr>
-<td>Archive</td>
-<td>.Shadow</td>
-</tr>
 
+## 📦 Compression
 
+Integrated compression system helps reduce archive size before storage.
 
-</table>
 
+## ⚡ Performance
 
-</section>
+Streaming file processing provides efficient memory usage and stable performance.
 
 
+## 📁 Custom Archive Format
 
+Hell Locker creates a dedicated archive format:
 
+```
+.Shadow
+```
 
 
-<section>
+## 🖥️ Modern Technology
 
+Built using:
 
-<h2 class="title">
-Archive Structure
-</h2>
+```
+C#
+.NET 9
+Windows x64
+```
 
 
-<div class="code">
+---
 
+# 🚀 Usage
 
-HEADER<br>
-↓<br>
-Cryptographic Parameters<br>
-↓<br>
-Encrypted Metadata<br>
-↓<br>
-Compressed File Data<br>
-↓<br>
-Archive Information
 
+## Creating an Archive
 
-</div>
 
+1. Start **Hell Locker Builder**.
 
-</section>
+2. Select the file you want to protect.
 
+3. Enter a password.
 
+4. Generate the archive.
 
 
+Example:
 
+```
+Document.pdf
 
-<footer>
+        ↓
 
-Hell Locker © 2026
+Document.Shadow
+```
+
+
+---
+
+
+## Restoring a File
+
+
+1. Start **Hell Locker Unlocker**.
+
+2. Select the `.Shadow` archive.
+
+3. Enter the original password.
+
+4. Restore the file.
+
+
+---
+
+# 📂 Archive Format
+
+
+Hell Locker uses a custom archive structure:
+
+
+```
+.Shadow Container
+
+│
+├── Header Information
+│
+├── Cryptographic Parameters
+│
+├── Protected Metadata
+│
+├── Compressed File Data
+│
+└── Archive Information
+
+```
+
+
+---
+
+# 🛠 Technical Information
+
+
+| Component | Technology |
+|---|---|
+| Programming Language | C# |
+| Framework | .NET 9 |
+| Platform | Windows x64 |
+| Encryption | AES-256 CBC |
+| Key Derivation | PBKDF2 |
+| Compression | GZip |
+| Archive Extension | .Shadow |
+
+
+---
+
+# 🎯 Project Goals
+
+
+Hell Locker was created to demonstrate:
+
+
+- C# desktop application development
+- Secure file processing concepts
+- Encryption implementation
+- Compression workflows
+- Custom archive formats
+- Modern .NET programming
+
+
+The project focuses on combining security concepts with a clean and simple user workflow.
+
+
+---
+
+# 📸 Screenshots
+
+Add application screenshots here:
+
+```
+/screenshots
+```
+
+Example:
+
+```
+Builder Interface
+
+Unlocker Interface
+
+Archive Example
+```
+
+
+---
+
+# 💻 Development
+
+
+Built with:
+
+```
+Language:
+C#
+
+Framework:
+.NET 9
+
+Platform:
+Windows
+
+IDE:
+Visual Studio
+```
+
+
+---
+
+# 📜 License
+
+
+MIT License
+
+
+---
+
+<p align="center">
+
+🔥 <b>Hell Locker</b>
 
 <br>
 
-Built with C# • .NET 9 • Secure Archive Technology
+Secure File Archive System
 
-</footer>
+<br><br>
 
+Built with C# and .NET
 
-
-</body>
-</html>
+</p>
