@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\Hell Locker\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C77C1229-5804-4E1B-A429-A4D743A149C7}|Hell Locker\\Hell Locker.csproj|c:\\users\\administrator\\desktop\\hell locker\\src\\hell locker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C77C1229-5804-4E1B-A429-A4D743A149C7}|Hell Locker\\Hell Locker.csproj|solutionrelative:hell locker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Hell Locker\\src\\Hell Locker\\Program.cs",
+              "RelativeDocumentMoniker": "Hell Locker\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Hell Locker\\src\\Hell Locker\\Program.cs",
+              "RelativeToolTip": "Hell Locker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T21:26:08.092Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
